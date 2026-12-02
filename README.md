@@ -19,6 +19,26 @@ It demonstrates how secure software design principles can be applied to protect 
 
 ---
 
+
+---
+
+## 🔹 Application Screenshots
+
+### 1. Customer Registration
+![Customer Registration](screenshots/register-customer.png)
+
+### 2. Customer Login
+![Customer Login](screenshots/login.png)
+
+### 3. Customer Chat Interface
+![Customer Chat Interface](screenshots/customer-chat.png)
+
+### 4. Admin Dashboard
+![Admin Dashboard](screenshots/admin-dashboard.png)
+
+---
+
+
 ## 🔹 Features
 
 - **Authentication with MFA (OTP-based login)**
