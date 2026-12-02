@@ -21,20 +21,19 @@ It demonstrates how secure software design principles can be applied to protect 
 ---
 
 
-
 ## 🔹 Application Screenshots
 
 ### 1. Customer Registration
-![Customer Registration](https://raw.githubusercontent.com/emantariq-dev/secure-chatbot-rbac/main/screenshots/register-customer.png)
+![Customer Registration](screenshots/register-customer.PNG)
 
 ### 2. Customer Login
-![Customer Login](https://raw.githubusercontent.com/emantariq-dev/secure-chatbot-rbac/main/screenshots/login-customer.png)
+![Customer Login](screenshots/login-customer.PNG)
 
 ### 3. Customer Chat Interface
-![Customer Chat Interface](https://raw.githubusercontent.com/emantariq-dev/secure-chatbot-rbac/main/screenshots/customer-chat.png)
+![Customer Chat Interface](screenshots/customer-chat.PNG)
 
 ### 4. Admin Dashboard
-![Admin Dashboard](https://raw.githubusercontent.com/emantariq-dev/secure-chatbot-rbac/main/screenshots/Admin-dashboard.png)
+![Admin Dashboard](screenshots/Admin-dashboard.PNG)
 
 
 
