@@ -17,8 +17,6 @@ The system is designed with a **security-first approach**, integrating:
 
 It demonstrates how secure software design principles can be applied to protect **sensitive data, user sessions, and system integrity** in real-world applications.
 
----
-
 
 ---
 
@@ -28,13 +26,13 @@ It demonstrates how secure software design principles can be applied to protect 
 ![Customer Registration](screenshots/register-customer.png)
 
 ### 2. Customer Login
-![Customer Login](screenshots/login.png)
+![Customer Login](screenshots/login-customer.png)
 
 ### 3. Customer Chat Interface
 ![Customer Chat Interface](screenshots/customer-chat.png)
 
 ### 4. Admin Dashboard
-![Admin Dashboard](screenshots/admin-dashboard.png)
+![Admin Dashboard](screenshots/Admin-dashboard.png)
 
 ---
 
