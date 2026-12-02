@@ -20,6 +20,7 @@ It demonstrates how secure software design principles can be applied to protect 
 
 ---
 
+
 ## 🔹 Application Screenshots
 
 ### 1. Customer Registration
@@ -33,6 +34,7 @@ It demonstrates how secure software design principles can be applied to protect 
 
 ### 4. Admin Dashboard
 ![Admin Dashboard](screenshots/Admin-dashboard.png)
+
 
 ---
 
