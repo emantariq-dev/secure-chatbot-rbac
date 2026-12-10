@@ -80,7 +80,7 @@ Demonstrates role-based permissions and access restrictions, ensuring that Admin
 <table>
   <tr>
     <td width="50%" align="center">
-      <b>RBAC Implementation</b>
+      <b>Admin Access</b>
       <br><br>
       <img src="security-controls/rbac-1.PNG" width="100%" alt="RBAC Implementation">
     </td>
