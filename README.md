@@ -1,95 +1,94 @@
 # Secure Chatbot with Role-Based Access Control (RBAC)
 
-<p align="center">
-  A security-focused full-stack e-commerce chatbot built with secure authentication, role-based authorization, session management, and application-level security controls.
-</p>
+**A Security-Focused Full-Stack E-Commerce Chatbot**
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Node.js-339933?logo=nodedotjs&logoColor=white" alt="Node.js">
-  <img src="https://img.shields.io/badge/Express.js-000000?logo=express&logoColor=white" alt="Express.js">
-  <img src="https://img.shields.io/badge/React.js-61DAFB?logo=react&logoColor=black" alt="React.js">
-  <img src="https://img.shields.io/badge/SQLite-003B57?logo=sqlite&logoColor=white" alt="SQLite">
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black" alt="JavaScript">
-</p>
+A full-stack web application designed to demonstrate secure customer interactions, role-based access management, and practical web application security controls.
+
+The application provides separate experiences for **Admin** and **Customer** users, combining authentication, protected chatbot functionality, sensitive data protection, and centralized security monitoring.
+
+The project focuses on applying security principles throughout the application lifecycle, from user authentication and access authorization to audit logging and suspicious activity detection.
 
 ---
 
-## Contents
+## Table of Contents
 
-- [Overview](#overview)
-- [Core Features](#core-features)
-- [Technology Stack](#technology-stack)
-- [Application Preview](#application-preview)
-- [Security Implementation](#security-implementation)
-- [Getting Started](#getting-started)
-
----
-
-## Overview
-
-**Secure Chatbot with Role-Based Access Control (RBAC)** is a full-stack e-commerce chatbot application developed with a security-first approach.
-
-The application integrates authentication, authorization, session security, and data protection mechanisms to safeguard user interactions and restrict access to protected resources.
-
-It supports two user roles — **Admin** and **Customer** — with role-specific access permissions and a dedicated administrative dashboard for security monitoring.
-
-The project focuses on demonstrating practical implementation of web application security controls, including:
-
-- Multi-Factor Authentication (MFA) through email-based OTP verification
-- Role-Based Access Control (RBAC)
-- JWT-based authentication and session management
-- Password hashing and token revocation
-- Personally Identifiable Information (PII) redaction
-- HTTPS enforcement
-- Prompt injection and Cross-Site Scripting (XSS) protection
-- Rate limiting
-- SHA-256 hash-chained audit logging
-- Anomaly detection and security monitoring
+1. [Project Overview](#project-overview)
+2. [Key Features](#key-features)
+3. [Technology Stack](#technology-stack)
+4. [Application Preview](#application-preview)
+5. [Security Implementation](#security-implementation)
+6. [Installation and Setup](#installation-and-setup)
 
 ---
 
-## Core Features
+## Project Overview
 
-| Category | Functionality |
+The application is built around a security-first approach, with multiple layers of protection integrated into its authentication, authorization, communication, and data-handling processes.
+
+It supports two user roles:
+
+- **Customer:** Accesses the chatbot through an authenticated interface.
+- **Admin:** Has access to administrative functionality and security monitoring.
+
+Beyond the chatbot functionality, the project demonstrates the implementation of security controls commonly considered in secure web application development.
+
+### Security Objectives
+
+| Security Area | Implementation |
 |---|---|
-| Authentication | Email-based OTP verification and JWT authentication |
-| Authorization | Role-specific access control for Admin and Customer users |
-| Session Security | JWT validation and token revocation |
-| Credential Protection | Password hashing using bcrypt |
-| Chatbot Security | Prompt injection protection and secure input handling |
-| Data Protection | PII redaction and sensitive information masking |
-| Communication Security | HTTPS enforcement |
-| Request Protection | Rate limiting and XSS protection |
-| Audit and Monitoring | SHA-256 hash-chained logs and anomaly detection |
-| Administration | Admin dashboard for security monitoring and audit visibility |
+| Identity and Access Management | Multi-Factor Authentication and Role-Based Access Control |
+| Authentication and Sessions | JWT authentication, token validation, and token revocation |
+| Credential Security | Password hashing using bcrypt |
+| Application Security | Input sanitization, XSS protection, and prompt injection defense |
+| Data Confidentiality | PII redaction and sensitive information masking |
+| Secure Communication | HTTPS enforcement |
+| Security Monitoring | Anomaly detection and administrative monitoring |
+| Audit Integrity | SHA-256 hash-chained audit logging |
+
+---
+
+## Key Features
+
+### Authentication and Access Management
+
+- Email-based OTP verification for Multi-Factor Authentication (MFA).
+- JWT-based user authentication.
+- Role-Based Access Control (RBAC) for Admin and Customer users.
+- Protected application resources and role-specific permissions.
+- Password hashing using bcrypt.
+- Token validation and revocation.
+
+### Chatbot and Application Security
+
+- Authenticated customer chatbot interactions.
+- Input sanitization and validation.
+- Prompt injection protection.
+- Cross-Site Scripting (XSS) protection.
+- Rate limiting to control excessive requests.
+- HTTPS enforcement for secure communication.
+
+### Data Protection and Security Monitoring
+
+- Personally Identifiable Information (PII) redaction.
+- Sensitive information masking.
+- SHA-256 hash-chained audit logs for tamper-evident logging.
+- Anomaly detection for identifying suspicious activity.
+- Administrative dashboard for security monitoring and audit visibility.
 
 ---
 
 ## Technology Stack
 
-**Backend**
-- Node.js
-- Express.js
-- SQLite
-- JSON Web Tokens (jsonwebtoken)
-- bcrypt
-- Nodemailer
-
-**Frontend**
-- React.js
-
-**Security**
-- Multi-Factor Authentication
-- Role-Based Access Control
-- JWT Authentication and Token Revocation
-- Password Hashing
-- Input Sanitization and Validation
-- PII Redaction and Output Masking
-- HTTPS Enforcement
-- Prompt Injection and XSS Protection
-- Rate Limiting
-- SHA-256 Hash-Chained Audit Logging
-- Anomaly Detection
+| Component | Technologies |
+|---|---|
+| Frontend | React.js |
+| Backend | Node.js, Express.js |
+| Database | SQLite |
+| Authentication and Credentials | JSON Web Tokens (jsonwebtoken), bcrypt |
+| Email Integration | Nodemailer |
+| Security and Data Protection | MFA, RBAC, HTTPS, PII Redaction, Input Validation |
+| Application Protection | XSS Protection, Prompt Injection Defense, Rate Limiting |
+| Audit and Integrity | SHA-256 Hash-Chained Logging |
 
 ---
 
@@ -135,7 +134,7 @@ The following screenshots showcase the application's main interfaces and functio
 
 ## Security Implementation
 
-This section presents the security controls implemented in the application, covering authentication, authorization, session security, data protection, attack prevention, and security monitoring.
+This section provides visual evidence of the security controls implemented in the application.
 
 ### 1. Authentication and Multi-Factor Authentication (MFA)
 
@@ -255,47 +254,46 @@ Demonstrates suspicious activity detection and security alerting to support secu
 
 ---
 
-## Getting Started
+## Installation and Setup
 
 ### Prerequisites
 
-Make sure the following tools are installed:
+Ensure the following tools are installed:
 
-- Node.js
+- [Node.js](https://nodejs.org/)
 - npm
-- Git
+- [Git](https://git-scm.com/)
 
-### Clone the Repository
+### 1. Clone the Repository
 
 ```bash
 git clone https://github.com/emantariq-dev/secure-chatbot-rbac.git
 ```
 
-### Navigate to the Project
+### 2. Navigate to the Project Directory
 
 ```bash
 cd secure-chatbot-rbac
 ```
 
-### Install Backend Dependencies
+### 3. Navigate to the Backend Directory
 
 ```bash
 cd backend
+```
+
+### 4. Install Dependencies
+
+```bash
 npm install
 ```
 
-### Run the Application
-
-To view the available scripts:
+### 5. Check Available Scripts
 
 ```bash
 npm run
 ```
 
-Execute the appropriate development or start script configured in `backend/package.json`.
+Review the scripts listed in `backend/package.json` and use the appropriate command to start the backend application.
 
 ---
-
-<p align="center">
-  <b>Application Security | Secure Authentication | Access Control | Full-Stack Development</b>
-</p>
