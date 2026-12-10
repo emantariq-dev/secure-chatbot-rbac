@@ -1,102 +1,99 @@
 # Secure Chatbot with Role-Based Access Control (RBAC)
 
 <p align="center">
-  A security-focused full-stack e-commerce chatbot demonstrating secure authentication, role-based authorization, session management, and application-level security controls.
+  A security-focused full-stack e-commerce chatbot built with secure authentication, role-based authorization, session management, and application-level security controls.
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Node.js-Backend-339933?logo=nodedotjs&logoColor=white" alt="Node.js">
-  <img src="https://img.shields.io/badge/Express.js-Framework-000000?logo=express&logoColor=white" alt="Express.js">
-  <img src="https://img.shields.io/badge/React.js-Frontend-61DAFB?logo=react&logoColor=black" alt="React.js">
-  <img src="https://img.shields.io/badge/SQLite-Database-003B57?logo=sqlite&logoColor=white" alt="SQLite">
-  <img src="https://img.shields.io/badge/Security--Focused-Application-blue" alt="Security Focused">
+  <img src="https://img.shields.io/badge/Node.js-339933?logo=nodedotjs&logoColor=white" alt="Node.js">
+  <img src="https://img.shields.io/badge/Express.js-000000?logo=express&logoColor=white" alt="Express.js">
+  <img src="https://img.shields.io/badge/React.js-61DAFB?logo=react&logoColor=black" alt="React.js">
+  <img src="https://img.shields.io/badge/SQLite-003B57?logo=sqlite&logoColor=white" alt="SQLite">
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black" alt="JavaScript">
 </p>
 
 ---
 
-## 📖 Table of Contents
+## Contents
 
-- [About the Project](#-about-the-project)
-- [Key Features](#-key-features)
-- [Technology Stack](#-technology-stack)
-- [Application Preview](#-application-preview)
-- [Security Implementation](#-security-implementation)
-- [Installation and Setup](#-installation-and-setup)
-
----
-
-## 📌 About the Project
-
-This project implements a **Secure E-commerce Chatbot** with **Role-Based Access Control (RBAC)** using a full-stack architecture.
-
-Designed with a **security-first approach**, the application integrates multiple authentication, authorization, and application-level security mechanisms to protect user interactions and sensitive information.
-
-### Security Highlights
-
-- Multi-Factor Authentication (MFA)
-- Role-Based Authorization (RBAC)
-- Secure Session Management using JWT
-- Password Hashing and Token Revocation
-- Input Sanitization and Output Masking
-- HTTPS Enforcement
-- Prompt Injection and Cross-Site Scripting (XSS) Protection
-- Tamper-Evident Audit Logging
-- Anomaly Detection and Rate Limiting
-
-The project demonstrates how secure software engineering principles can be applied to protect **sensitive data, user sessions, and system integrity** in web applications.
+- [Overview](#overview)
+- [Core Features](#core-features)
+- [Technology Stack](#technology-stack)
+- [Application Preview](#application-preview)
+- [Security Implementation](#security-implementation)
+- [Getting Started](#getting-started)
 
 ---
 
-## ✨ Key Features
+## Overview
 
-| Feature | Description |
+**Secure Chatbot with Role-Based Access Control (RBAC)** is a full-stack e-commerce chatbot application developed with a security-first approach.
+
+The application integrates authentication, authorization, session security, and data protection mechanisms to safeguard user interactions and restrict access to protected resources.
+
+It supports two user roles — **Admin** and **Customer** — with role-specific access permissions and a dedicated administrative dashboard for security monitoring.
+
+The project focuses on demonstrating practical implementation of web application security controls, including:
+
+- Multi-Factor Authentication (MFA) through email-based OTP verification
+- Role-Based Access Control (RBAC)
+- JWT-based authentication and session management
+- Password hashing and token revocation
+- Personally Identifiable Information (PII) redaction
+- HTTPS enforcement
+- Prompt injection and Cross-Site Scripting (XSS) protection
+- Rate limiting
+- SHA-256 hash-chained audit logging
+- Anomaly detection and security monitoring
+
+---
+
+## Core Features
+
+| Category | Functionality |
 |---|---|
-| **Multi-Factor Authentication** | OTP-based email verification |
-| **JWT Authentication** | Secure session management and token validation |
-| **Role-Based Access Control** | Separate permissions for Admin and Customer users |
-| **Secure Chat Interface** | Authenticated chatbot interactions |
-| **Password Hashing** | Secure credential storage using bcrypt |
-| **Token Revocation** | Invalidation of authentication tokens |
-| **PII Protection** | Sensitive information masking and redaction |
-| **Prompt Injection Defense** | Protection against malicious chatbot inputs |
-| **XSS Protection** | Secure input handling and validation |
-| **HTTPS Enforcement** | Secure client-server communication |
-| **Rate Limiting** | Control of excessive and repeated requests |
-| **Audit Logging** | SHA-256 hash-chained logs for integrity verification |
-| **Anomaly Detection** | Suspicious activity identification and alerting |
-| **Admin Dashboard** | Centralized audit logs and security monitoring |
+| Authentication | Email-based OTP verification and JWT authentication |
+| Authorization | Role-specific access control for Admin and Customer users |
+| Session Security | JWT validation and token revocation |
+| Credential Protection | Password hashing using bcrypt |
+| Chatbot Security | Prompt injection protection and secure input handling |
+| Data Protection | PII redaction and sensitive information masking |
+| Communication Security | HTTPS enforcement |
+| Request Protection | Rate limiting and XSS protection |
+| Audit and Monitoring | SHA-256 hash-chained logs and anomaly detection |
+| Administration | Admin dashboard for security monitoring and audit visibility |
 
 ---
 
-## 🛠️ Technology Stack
+## Technology Stack
 
-### Backend
+**Backend**
 - Node.js
 - Express.js
 - SQLite
-- JWT (jsonwebtoken)
+- JSON Web Tokens (jsonwebtoken)
 - bcrypt
 - Nodemailer
 
-### Frontend
+**Frontend**
 - React.js
 
-### Security Technologies and Mechanisms
-- Multi-Factor Authentication (MFA)
-- Role-Based Access Control (RBAC)
+**Security**
+- Multi-Factor Authentication
+- Role-Based Access Control
 - JWT Authentication and Token Revocation
 - Password Hashing
-- HTTPS Enforcement
 - Input Sanitization and Validation
-- Output Masking and PII Protection
+- PII Redaction and Output Masking
+- HTTPS Enforcement
 - Prompt Injection and XSS Protection
 - Rate Limiting
 - SHA-256 Hash-Chained Audit Logging
-- Anomaly Detection and Alerting
+- Anomaly Detection
 
 ---
 
-## 🖥️ Application Preview
+## Application Preview
 
 The following screenshots showcase the application's main interfaces and functionality for Customer and Admin users.
 
@@ -136,7 +133,7 @@ The following screenshots showcase the application's main interfaces and functio
 
 ---
 
-## 🔐 Security Implementation
+## Security Implementation
 
 This section presents the security controls implemented in the application, covering authentication, authorization, session security, data protection, attack prevention, and security monitoring.
 
@@ -258,50 +255,47 @@ Demonstrates suspicious activity detection and security alerting to support secu
 
 ---
 
-## 🚀 Installation and Setup
+## Getting Started
 
 ### Prerequisites
+
+Make sure the following tools are installed:
 
 - Node.js
 - npm
 - Git
 
-### 1. Clone the Repository
+### Clone the Repository
 
 ```bash
 git clone https://github.com/emantariq-dev/secure-chatbot-rbac.git
 ```
 
-### 2. Navigate to the Project Directory
+### Navigate to the Project
 
 ```bash
 cd secure-chatbot-rbac
 ```
 
-### 3. Navigate to Backend
+### Install Backend Dependencies
 
 ```bash
 cd backend
-```
-
-### 4. Install Dependencies
-
-```bash
 npm install
 ```
 
-### 5. Run the Application
+### Run the Application
 
-Check the available scripts in `backend/package.json`:
+To view the available scripts:
 
 ```bash
 npm run
 ```
 
-Execute the appropriate development or start script configured in the project.
+Execute the appropriate development or start script configured in `backend/package.json`.
 
 ---
 
 <p align="center">
-  <b>Secure Application Development | Authentication | Access Control | Web Application Security</b>
+  <b>Application Security | Secure Authentication | Access Control | Full-Stack Development</b>
 </p>
